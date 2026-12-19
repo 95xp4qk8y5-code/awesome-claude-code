@@ -1,0 +1,17 @@
+{
+  "name": "Claude Code Action",
+  "url": "https://github.com/anthropics/claude-code-action",
+  "description": "Official GitHub Action for running Claude Code directly inside pull requests and issues to answer questions and ship fixes.",
+  "category": "hooks-commands",
+  "tags": [
+    "github-actions",
+    "ci",
+    "official"
+  ],
+  "github": "https://github.com/anthropics/claude-code-action",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

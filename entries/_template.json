@@ -1,0 +1,15 @@
+{
+  "name": "Example Claude Skill",
+  "url": "https://github.com/example/example-claude-skill",
+  "description": "Reusable SKILL.md workflow that helps Claude Code execute a specialized engineering task.",
+  "category": "skills",
+  "tags": [
+    "claude-code",
+    "skill-md",
+    "workflow"
+  ],
+  "github": "https://github.com/example/example-claude-skill",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}

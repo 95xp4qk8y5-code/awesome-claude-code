@@ -1,0 +1,16 @@
+{
+  "name": "Anthropic Skills",
+  "url": "https://github.com/anthropics/skills",
+  "description": "Official repository of reusable Agent Skills (SKILL.md) demonstrating how to extend Claude with specialized capabilities.",
+  "category": "skills",
+  "tags": [
+    "official",
+    "skill-md",
+    "skills"
+  ],
+  "github": "https://github.com/anthropics/skills",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

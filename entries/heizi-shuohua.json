@@ -1,0 +1,17 @@
+{
+  "name": "Heizi Shuohua",
+  "url": "https://github.com/buttercannfly/heizi-shuohua",
+  "description": "Anti-sycophancy AI roast skill for Claude Code, Cursor, Codex, and Antigravity with evidence-only audits and retro report cards.",
+  "category": "skills",
+  "tags": [
+    "skill-md",
+    "review",
+    "audit"
+  ],
+  "github": "https://github.com/buttercannfly/heizi-shuohua",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

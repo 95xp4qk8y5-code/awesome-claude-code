@@ -1,0 +1,16 @@
+{
+  "name": "Claude Code",
+  "url": "https://github.com/anthropics/claude-code",
+  "description": "Official Anthropic agentic coding tool that lives in your terminal, understands your codebase, and executes dev workflows.",
+  "category": "workflows-guides",
+  "tags": [
+    "official",
+    "cli",
+    "anthropic"
+  ],
+  "github": "https://github.com/anthropics/claude-code",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}
