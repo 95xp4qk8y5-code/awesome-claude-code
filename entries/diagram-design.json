@@ -1,0 +1,21 @@
+{
+  "name": "Diagram Design",
+  "url": "https://github.com/cathrynlavery/diagram-design",
+  "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "data-visualization"
+  ],
+  "github": "https://github.com/cathrynlavery/diagram-design",
+  "license": "MIT",
+  "stars": 82920,
+  "language": "HTML",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "paseo",
+  "url": "https://github.com/getpaseo/paseo",
+  "description": "Orchestrate multiple coding agents from desktop and mobile",
+  "category": "subagents",
+  "tags": [
+    "ade",
+    "agents",
+    "android",
+    "claude-code"
+  ],
+  "github": "https://github.com/getpaseo/paseo",
+  "stars": 28417,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

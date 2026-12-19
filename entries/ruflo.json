@@ -1,0 +1,21 @@
+{
+  "name": "ruflo",
+  "url": "https://github.com/ruvnet/ruflo",
+  "description": "The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG...",
+  "category": "subagents",
+  "tags": [
+    "agent-memory",
+    "agent-orchestration",
+    "agentic-ai",
+    "agentic-workflow"
+  ],
+  "github": "https://github.com/ruvnet/ruflo",
+  "license": "MIT",
+  "stars": 84716,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

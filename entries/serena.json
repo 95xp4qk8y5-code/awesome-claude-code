@@ -1,0 +1,20 @@
+{
+  "name": "serena",
+  "url": "https://github.com/oraios/serena",
+  "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent",
+  "category": "plugins-mcp",
+  "tags": [
+    "agent",
+    "ai",
+    "ai-coding",
+    "claude"
+  ],
+  "github": "https://github.com/oraios/serena",
+  "stars": 32365,
+  "language": "Python",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

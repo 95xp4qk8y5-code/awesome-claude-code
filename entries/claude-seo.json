@@ -1,0 +1,21 @@
+{
+  "name": "Claude Seo",
+  "url": "https://github.com/AgriciDaniel/claude-seo",
+  "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce,...",
+  "category": "skills",
+  "tags": [
+    "ai",
+    "ai-seo",
+    "claude-code",
+    "claude-code-skill"
+  ],
+  "github": "https://github.com/AgriciDaniel/claude-seo",
+  "license": "MIT",
+  "stars": 36259,
+  "language": "Python",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

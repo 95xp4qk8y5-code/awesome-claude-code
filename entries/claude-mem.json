@@ -1,0 +1,21 @@
+{
+  "name": "Claude Mem",
+  "url": "https://github.com/thedotmack/claude-mem",
+  "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code,...",
+  "category": "skills",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "ai-memory",
+    "anthropic"
+  ],
+  "github": "https://github.com/thedotmack/claude-mem",
+  "license": "Apache-2.0",
+  "stars": 123392,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

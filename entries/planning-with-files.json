@@ -1,0 +1,21 @@
+{
+  "name": "Planning With Files",
+  "url": "https://github.com/OthmanAdi/planning-with-files",
+  "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor,...",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "autonomous-agents",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/OthmanAdi/planning-with-files",
+  "license": "MIT",
+  "stars": 28675,
+  "language": "Shell",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

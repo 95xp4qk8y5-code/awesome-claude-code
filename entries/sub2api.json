@@ -1,0 +1,21 @@
+{
+  "name": "sub2api",
+  "url": "https://github.com/Wei-Shaw/sub2api",
+  "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+  "category": "other",
+  "tags": [
+    "2api",
+    "antigravity2api",
+    "cc2api",
+    "claude"
+  ],
+  "github": "https://github.com/Wei-Shaw/sub2api",
+  "license": "LGPL-3.0",
+  "stars": 47752,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "gstack",
+  "url": "https://github.com/garrytan/gstack",
+  "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "code-review"
+  ],
+  "github": "https://github.com/garrytan/gstack",
+  "license": "MIT",
+  "stars": 144919,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "humanizer",
+  "url": "https://github.com/blader/humanizer",
+  "description": "Agent skill that removes signs of AI-generated writing from text",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "ai-humanizer",
+    "ai-writing",
+    "chatgpt"
+  ],
+  "github": "https://github.com/blader/humanizer",
+  "license": "MIT",
+  "stars": 82318,
+  "language": "Python",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

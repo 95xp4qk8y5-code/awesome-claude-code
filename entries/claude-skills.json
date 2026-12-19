@@ -1,0 +1,21 @@
+{
+  "name": "Claude Skills",
+  "url": "https://github.com/alirezarezvani/claude-skills",
+  "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering,...",
+  "category": "skills",
+  "tags": [
+    "agent-plugins",
+    "agent-skills",
+    "agentic-ai",
+    "ai-coding-agent"
+  ],
+  "github": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "stars": 31424,
+  "language": "Python",
+  "pushed_at": "2026-12-05",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

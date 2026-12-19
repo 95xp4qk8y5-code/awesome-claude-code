@@ -1,0 +1,21 @@
+{
+  "name": "Ai Website Cloner Template",
+  "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+  "description": "Clone any website with one command using AI coding agents",
+  "category": "skills",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "ai-tools",
+    "automation"
+  ],
+  "github": "https://github.com/JCodesMore/ai-website-cloner-template",
+  "license": "MIT",
+  "stars": 41314,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

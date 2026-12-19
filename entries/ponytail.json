@@ -1,0 +1,21 @@
+{
+  "name": "ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/DietrichGebert/ponytail",
+  "license": "MIT",
+  "stars": 216252,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

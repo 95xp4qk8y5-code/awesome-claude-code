@@ -1,0 +1,21 @@
+{
+  "name": "Agent Skills",
+  "url": "https://github.com/addyosmani/agent-skills",
+  "description": "Production-grade engineering skills for AI coding agents.",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex"
+  ],
+  "github": "https://github.com/addyosmani/agent-skills",
+  "license": "MIT",
+  "stars": 125686,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-03",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

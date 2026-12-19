@@ -1,0 +1,21 @@
+{
+  "name": "Next Ai Draw Io",
+  "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+  "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
+  "category": "plugins-mcp",
+  "tags": [
+    "ai",
+    "architecture-diagram",
+    "claude-code",
+    "deepseek-harness"
+  ],
+  "github": "https://github.com/DayuanJiang/next-ai-draw-io",
+  "license": "Apache-2.0",
+  "stars": 37626,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

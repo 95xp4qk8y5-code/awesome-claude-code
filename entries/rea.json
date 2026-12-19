@@ -1,0 +1,21 @@
+{
+  "name": "rea",
+  "url": "https://github.com/morluto/rea",
+  "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code"
+  ],
+  "github": "https://github.com/morluto/rea",
+  "license": "MIT",
+  "stars": 504321,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

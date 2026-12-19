@@ -1,0 +1,21 @@
+{
+  "name": "magpie",
+  "url": "https://github.com/yetone/magpie",
+  "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+  "category": "statuslines-ui",
+  "tags": [
+    "ai-agents",
+    "chatgpt",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/yetone/magpie",
+  "license": "MIT",
+  "stars": 50340,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

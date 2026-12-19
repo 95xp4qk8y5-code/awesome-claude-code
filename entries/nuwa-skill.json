@@ -1,0 +1,21 @@
+{
+  "name": "Nuwa Skill",
+  "url": "https://github.com/alchaincyf/nuwa-skill",
+  "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-code-skills"
+  ],
+  "github": "https://github.com/alchaincyf/nuwa-skill",
+  "license": "MIT",
+  "stars": 40763,
+  "language": "Python",
+  "pushed_at": "2026-12-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

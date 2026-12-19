@@ -1,0 +1,21 @@
+{
+  "name": "SkillSpector",
+  "url": "https://github.com/NVIDIA/SkillSpector",
+  "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+  "category": "skills",
+  "tags": [
+    "agent-security",
+    "agent-skills",
+    "agentic-ai",
+    "ai-security"
+  ],
+  "github": "https://github.com/NVIDIA/SkillSpector",
+  "license": "Apache-2.0",
+  "stars": 30028,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

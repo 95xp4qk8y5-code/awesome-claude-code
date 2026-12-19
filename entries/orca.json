@@ -1,0 +1,21 @@
+{
+  "name": "orca",
+  "url": "https://github.com/stablyai/orca",
+  "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+  "category": "subagents",
+  "tags": [
+    "ade",
+    "agent-ide",
+    "ai-agents",
+    "automation"
+  ],
+  "github": "https://github.com/stablyai/orca",
+  "license": "MIT",
+  "stars": 195393,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

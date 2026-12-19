@@ -1,0 +1,21 @@
+{
+  "name": "OmniRoute",
+  "url": "https://github.com/cheaper-inference/OmniRoute",
+  "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source...",
+  "category": "plugins-mcp",
+  "tags": [
+    "a2a",
+    "ai-agents",
+    "ai-gateway",
+    "anthropic"
+  ],
+  "github": "https://github.com/cheaper-inference/OmniRoute",
+  "license": "MIT",
+  "stars": 94935,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

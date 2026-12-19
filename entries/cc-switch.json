@@ -1,0 +1,21 @@
+{
+  "name": "Cc Switch",
+  "url": "https://github.com/farion1231/cc-switch",
+  "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+  "category": "skills",
+  "tags": [
+    "ai-tools",
+    "claude-code",
+    "codex",
+    "deepseek-harness"
+  ],
+  "github": "https://github.com/farion1231/cc-switch",
+  "license": "MIT",
+  "stars": 162480,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

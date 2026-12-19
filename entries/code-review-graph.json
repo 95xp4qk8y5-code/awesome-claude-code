@@ -1,0 +1,21 @@
+{
+  "name": "Code Review Graph",
+  "url": "https://github.com/tirth8205/code-review-graph",
+  "description": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
+  "category": "plugins-mcp",
+  "tags": [
+    "ai-coding",
+    "claude",
+    "claude-code",
+    "code-review"
+  ],
+  "github": "https://github.com/tirth8205/code-review-graph",
+  "license": "MIT",
+  "stars": 33216,
+  "language": "Python",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

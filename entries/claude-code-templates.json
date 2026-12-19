@@ -1,0 +1,21 @@
+{
+  "name": "Claude Code Templates",
+  "url": "https://github.com/davila7/claude-code-templates",
+  "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "anthropic",
+    "anthropic-claude"
+  ],
+  "github": "https://github.com/davila7/claude-code-templates",
+  "license": "MIT",
+  "stars": 35122,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

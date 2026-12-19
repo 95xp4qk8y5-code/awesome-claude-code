@@ -1,0 +1,21 @@
+{
+  "name": "herdr",
+  "url": "https://github.com/herdrdev/herdr",
+  "description": "the runtime your coding agents live on",
+  "category": "subagents",
+  "tags": [
+    "agent",
+    "agent-orchestration",
+    "ai",
+    "ai-agents"
+  ],
+  "github": "https://github.com/herdrdev/herdr",
+  "license": "Apache-2.0",
+  "stars": 55890,
+  "language": "Rust",
+  "pushed_at": "2026-12-05",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

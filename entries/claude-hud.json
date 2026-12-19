@@ -1,0 +1,21 @@
+{
+  "name": "Claude Hud",
+  "url": "https://github.com/jarrodwatts/claude-hud",
+  "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+  "category": "plugins-mcp",
+  "tags": [
+    "anthropic",
+    "claude",
+    "claude-code",
+    "cli"
+  ],
+  "github": "https://github.com/jarrodwatts/claude-hud",
+  "license": "MIT",
+  "stars": 29419,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

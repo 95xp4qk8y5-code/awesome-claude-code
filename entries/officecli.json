@@ -1,0 +1,21 @@
+{
+  "name": "OfficeCLI",
+  "url": "https://github.com/iOfficeAI/OfficeCLI",
+  "description": "OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
+  "category": "skills",
+  "tags": [
+    "agent",
+    "ai",
+    "claude-code",
+    "cli"
+  ],
+  "github": "https://github.com/iOfficeAI/OfficeCLI",
+  "license": "Apache-2.0",
+  "stars": 34156,
+  "language": "C#",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

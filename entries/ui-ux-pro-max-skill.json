@@ -1,0 +1,21 @@
+{
+  "name": "Ui Ux Pro Max Skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "category": "skills",
+  "tags": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "license": "MIT",
+  "stars": 165485,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

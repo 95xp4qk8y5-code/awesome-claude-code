@@ -1,0 +1,21 @@
+{
+  "name": "Claude BugHunter",
+  "url": "https://github.com/elementalsouls/Claude-BugHunter",
+  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity +...",
+  "category": "skills",
+  "tags": [
+    "ai-security",
+    "anthropic",
+    "application-security",
+    "bug-bounty"
+  ],
+  "github": "https://github.com/elementalsouls/Claude-BugHunter",
+  "license": "MIT",
+  "stars": 39567,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "marketingskills",
+  "url": "https://github.com/coreyhaines31/marketingskills",
+  "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "ai-seo",
+    "claude"
+  ],
+  "github": "https://github.com/coreyhaines31/marketingskills",
+  "license": "MIT",
+  "stars": 67143,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

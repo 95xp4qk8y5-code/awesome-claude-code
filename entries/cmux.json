@@ -1,0 +1,20 @@
+{
+  "name": "cmux",
+  "url": "https://github.com/manaflow-ai/cmux",
+  "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+  "category": "statuslines-ui",
+  "tags": [
+    "amp",
+    "claude-code",
+    "cli",
+    "codex"
+  ],
+  "github": "https://github.com/manaflow-ai/cmux",
+  "stars": 29242,
+  "language": "Swift",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "RuView",
+  "url": "https://github.com/ruvnet/RuView",
+  "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+  "category": "hooks-commands",
+  "tags": [
+    "claude",
+    "claude-code",
+    "esp32",
+    "firmware"
+  ],
+  "github": "https://github.com/ruvnet/RuView",
+  "license": "MIT",
+  "stars": 107755,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "skills",
+  "url": "https://github.com/emilkowalski/skills",
+  "description": "Skills for Designers and Engineers.",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "animation",
+    "claude-code",
+    "codex"
+  ],
+  "github": "https://github.com/emilkowalski/skills",
+  "license": "MIT",
+  "stars": 66716,
+  "language": "Markdown",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

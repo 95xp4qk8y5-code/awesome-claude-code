@@ -1,0 +1,21 @@
+{
+  "name": "Claude Code Game Studios",
+  "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+  "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+  "category": "skills",
+  "tags": [
+    "ai-agents",
+    "ai-assisted-development",
+    "anthropic",
+    "claude"
+  ],
+  "github": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+  "license": "MIT",
+  "stars": 43695,
+  "language": "Shell",
+  "pushed_at": "2026-11-09",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

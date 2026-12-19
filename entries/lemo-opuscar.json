@@ -1,0 +1,20 @@
+{
+  "name": "Lemo Opuscar",
+  "url": "https://github.com/lemomo-ai/lemo-opuscar",
+  "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. ·...",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "ai-short-film",
+    "ai-video"
+  ],
+  "github": "https://github.com/lemomo-ai/lemo-opuscar",
+  "stars": 30951,
+  "language": "JavaScript",
+  "pushed_at": "2026-11-26",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

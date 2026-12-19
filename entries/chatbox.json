@@ -1,0 +1,21 @@
+{
+  "name": "chatbox",
+  "url": "https://github.com/chatboxai/chatbox",
+  "description": "Powerful AI Client",
+  "category": "other",
+  "tags": [
+    "assistant",
+    "chatbot",
+    "chatgpt",
+    "claude"
+  ],
+  "github": "https://github.com/chatboxai/chatbox",
+  "license": "GPL-3.0",
+  "stars": 42814,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}
