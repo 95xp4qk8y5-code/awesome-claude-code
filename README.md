@@ -1,14 +1,16 @@
 # 🧠 Awesome Claude Code
 
-[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.1-4f46e5?style=flat-square)](./AGENTS.md)
-[![CI Curation](https://img.shields.io/badge/CI-automated%20quality%20checks-16a34a?style=flat-square)](./.github/workflows/issue-submit.yml)
-[![Entries](https://img.shields.io/badge/entries-85-0284c7?style=flat-square)](./index.json)
+[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
+[![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
+[![Entries](https://img.shields.io/badge/entries-86-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-claude-code?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-claude-code)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
 > Curated directory of Claude Code skills, subagents, hooks, plugins, and workflows with automated CI quality checks and fast auto-merge.
 
+**Searchable Web Directory:** [buttercannfly.github.io/awesome/claude-code/](https://buttercannfly.github.io/awesome/claude-code/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
+**Catalog Health:** **86** live-verified entries · **86** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -72,7 +74,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 
 | Category ID | Title | Entries |
 | --- | --- | ---: |
-| `skills` | Agent Skills (SKILL.md) | 50 |
+| `skills` | Agent Skills (SKILL.md) | 51 |
 | `subagents` | Subagents &amp; Multi-Agent Roles | 6 |
 | `hooks-commands` | Hooks, Slash Commands &amp; Automation | 6 |
 | `plugins-mcp` | Plugins &amp; MCP Integrations | 8 |
@@ -85,7 +87,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 
 ## 📑 Contents
 
-- [Agent Skills (SKILL.md)](#agent-skills-skillmd) (50)
+- [Agent Skills (SKILL.md)](#agent-skills-skillmd) (51)
 - [Subagents & Multi-Agent Roles](#subagents-multi-agent-roles) (6)
 - [Hooks, Slash Commands & Automation](#hooks-slash-commands-automation) (6)
 - [Plugins & MCP Integrations](#plugins-mcp-integrations) (8)
@@ -152,6 +154,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 - [Planning With Files](https://github.com/OthmanAdi/planning-with-files) — Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor,... — `★28.7k` · `Shell` · `MIT` · `#agent-skills` `#autonomous-agents` `#claude`
 - [Ego Lite](https://github.com/citrolabs/ego-lite) — The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config. — `★28.6k` · `JavaScript` · `MIT` · `#agent-skills` `#ai-agent` `#automation`
 - [Heizi Shuohua](https://github.com/buttercannfly/heizi-shuohua) — Anti-sycophancy AI roast skill for Claude Code, Cursor, Codex, and Antigravity with evidence-only audits and retro report cards. — `★6` · `TypeScript` · `MIT` · `#skill-md` `#review` `#audit`
+- [awesome-submitter-skill](https://github.com/buttercannfly/awesome-submitter-skill) — Agent Skill (SKILL.md) with a zero-dependency CLI to audit GitHub awesome-list PR merge velocity, backlog, and rules before submitting. — `★0` · `JavaScript` · `MIT` · `#skill-md` `#awesome-list` `#audit`
 
 ### Subagents & Multi-Agent Roles
 
@@ -224,4 +227,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **85** · Updated: 2026-12-19_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **86** · Updated: 2026-12-19_

@@ -1,0 +1,17 @@
+{
+  "name": "awesome-submitter-skill",
+  "url": "https://github.com/buttercannfly/awesome-submitter-skill",
+  "description": "Agent Skill (SKILL.md) with a zero-dependency CLI to audit GitHub awesome-list PR merge velocity, backlog, and rules before submitting.",
+  "category": "skills",
+  "tags": ["skill-md", "awesome-list", "audit"],
+  "github": "https://github.com/buttercannfly/awesome-submitter-skill",
+  "license": "MIT",
+  "stars": 0,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "affiliation": true,
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "antigravity",
+  "added_at": "2026-12-19"
+}

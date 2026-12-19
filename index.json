@@ -1,12 +1,14 @@
 {
-  "protocol": "ai-awesome/v1.1",
+  "protocol": "ai-awesome/v1.2",
   "repo": "buttercannfly/awesome-claude-code",
   "title": "Awesome Claude Code",
   "tagline": "Curated directory of Claude Code skills, subagents, hooks, plugins, and workflows with automated CI quality checks and fast auto-merge.",
+  "web_url": "https://buttercannfly.github.io/awesome/claude-code/",
   "admission_policy": {
     "automated_quality_checks": true,
     "live_url_check": true,
     "reject_archived_and_forks": true,
+    "require_mcp_signal": false,
     "max_inactive_days": 180,
     "min_project_stars": 0,
     "star_anti_spam_gate": true,
@@ -79,7 +81,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 85,
+  "entry_count": 86,
   "updated_at": "2026-12-19",
   "entries": [
     {
@@ -1933,6 +1935,28 @@
       "stars": 6,
       "pushed_at": "2026-12-09",
       "language": "TypeScript"
+    },
+    {
+      "slug": "awesome-submitter-skill",
+      "name": "awesome-submitter-skill",
+      "url": "https://github.com/buttercannfly/awesome-submitter-skill",
+      "description": "Agent Skill (SKILL.md) with a zero-dependency CLI to audit GitHub awesome-list PR merge velocity, backlog, and rules before submitting.",
+      "category": "skills",
+      "tags": [
+        "skill-md",
+        "awesome-list",
+        "audit"
+      ],
+      "github": "https://github.com/buttercannfly/awesome-submitter-skill",
+      "license": "MIT",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-19",
+      "affiliation": true,
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-19"
     }
   ]
 }
