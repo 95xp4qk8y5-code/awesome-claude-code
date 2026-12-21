@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-87-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-88-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-claude-code?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-claude-code)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/claude-code/](https://buttercannfly.github.io/awesome/claude-code/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **87** live-verified entries · **86** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **88** live-verified entries · **87** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -77,7 +77,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 | `skills` | Agent Skills (SKILL.md) | 51 |
 | `subagents` | Subagents &amp; Multi-Agent Roles | 6 |
 | `hooks-commands` | Hooks, Slash Commands &amp; Automation | 6 |
-| `plugins-mcp` | Plugins &amp; MCP Integrations | 8 |
+| `plugins-mcp` | Plugins &amp; MCP Integrations | 9 |
 | `claudemd-templates` | CLAUDE.md, Rules &amp; Prompts | 3 |
 | `statuslines-ui` | Statuslines, GUIs &amp; Companion Apps | 3 |
 | `workflows-guides` | Workflows, Harnesses &amp; Guides | 2 |
@@ -90,7 +90,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 - [Agent Skills (SKILL.md)](#agent-skills-skillmd) (51)
 - [Subagents & Multi-Agent Roles](#subagents-multi-agent-roles) (6)
 - [Hooks, Slash Commands & Automation](#hooks-slash-commands-automation) (6)
-- [Plugins & MCP Integrations](#plugins-mcp-integrations) (8)
+- [Plugins & MCP Integrations](#plugins-mcp-integrations) (9)
 - [CLAUDE.md, Rules & Prompts](#claudemd-rules-prompts) (3)
 - [Statuslines, GUIs & Companion Apps](#statuslines-guis-companion-apps) (3)
 - [Workflows, Harnesses & Guides](#workflows-harnesses-guides) (2)
@@ -184,6 +184,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 - [atuin](https://github.com/atuinsh/atuin) — Shell history and AI agent sessions, searchable, resumable and synced across machines — `★33k` · `Rust` · `MIT` · `#ai-agents` `#bash` `#claude-code`
 - [serena](https://github.com/oraios/serena) — A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent — `★32.4k` · `Python` · `#agent` `#ai` `#ai-coding`
 - [Claude Hud](https://github.com/jarrodwatts/claude-hud) — A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress — `★29.4k` · `JavaScript` · `MIT` · `#anthropic` `#claude` `#claude-code`
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&amp;A), and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `#claude-code` `#skill-md` `#mcp`
 
 ### CLAUDE.md, Rules & Prompts
 
@@ -240,4 +241,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **87** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **88** · Updated: 2026-12-21_

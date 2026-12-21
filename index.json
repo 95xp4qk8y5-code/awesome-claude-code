@@ -84,7 +84,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 87,
+  "entry_count": 88,
   "updated_at": "2026-12-21",
   "entries": [
     {
@@ -1917,6 +1917,29 @@
       "stars": 10382,
       "pushed_at": "2026-12-18",
       "language": "TypeScript"
+    },
+    {
+      "slug": "health-vietnam",
+      "name": "Health Vietnam",
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "description": "Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&A), and zero-auth Remote MCP (https://healthvietnam.com/mcp).",
+      "category": "plugins-mcp",
+      "tags": [
+        "claude-code",
+        "skill-md",
+        "mcp",
+        "health",
+        "clinical"
+      ],
+      "github": "https://github.com/healthvietnam/healthvietnam.com",
+      "license": "CC-BY-4.0",
+      "affiliation": true,
+      "submitted_by": "pluginmd",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-21",
+      "pushed_at": "2026-12-21",
+      "stars": 6
     },
     {
       "slug": "heizi-shuohua",
