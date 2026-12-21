@@ -1,0 +1,18 @@
+{
+  "name": "Health Vietnam",
+  "url": "https://github.com/healthvietnam/healthvietnam.com",
+  "description": "Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&A), and zero-auth Remote MCP (https://healthvietnam.com/mcp).",
+  "category": "plugins-mcp",
+  "tags": [
+    "claude-code",
+    "skill-md",
+    "mcp",
+    "health",
+    "clinical"
+  ],
+  "github": "https://github.com/healthvietnam/healthvietnam.com",
+  "license": "CC-BY-4.0",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
