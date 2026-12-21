@@ -1,0 +1,18 @@
+{
+  "name": "AxiVault Web3 & MCP Security Toolkit",
+  "url": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+  "description": "Zero-dependency stdio MCP server and SKILL.md that disassembles EVM/EIP-7702 bytecode, scans MCP tool lists for prompt-injection poisoning, checks package CVEs with OSV and EPSS, and connects to 22 x402 Web3 and DeFi feeds.",
+  "category": "plugins-mcp",
+  "tags": [
+    "mcp",
+    "security",
+    "skill-md",
+    "ethereum",
+    "x402"
+  ],
+  "github": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
