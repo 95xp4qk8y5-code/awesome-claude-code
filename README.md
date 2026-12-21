@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-86-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-87-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-claude-code?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-claude-code)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/claude-code/](https://buttercannfly.github.io/awesome/claude-code/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **86** live-verified entries · **86** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **87** live-verified entries · **86** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -81,7 +81,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 | `claudemd-templates` | CLAUDE.md, Rules &amp; Prompts | 3 |
 | `statuslines-ui` | Statuslines, GUIs &amp; Companion Apps | 3 |
 | `workflows-guides` | Workflows, Harnesses &amp; Guides | 2 |
-| `other` | Other Claude Code Resources | 7 |
+| `other` | Other Claude Code Resources | 8 |
 
 ---
 
@@ -94,7 +94,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 - [CLAUDE.md, Rules & Prompts](#claudemd-rules-prompts) (3)
 - [Statuslines, GUIs & Companion Apps](#statuslines-guis-companion-apps) (3)
 - [Workflows, Harnesses & Guides](#workflows-harnesses-guides) (2)
-- [Other Claude Code Resources](#other-claude-code-resources) (7)
+- [Other Claude Code Resources](#other-claude-code-resources) (8)
 
 ---
 
@@ -211,6 +211,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 - [sub2api](https://github.com/Wei-Shaw/sub2api) — Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。 — `★47.8k` · `Go` · `LGPL-3.0` · `#2api` `#antigravity2api` `#cc2api`
 - [chatbox](https://github.com/chatboxai/chatbox) — Powerful AI Client — `★42.8k` · `TypeScript` · `GPL-3.0` · `#assistant` `#chatbot` `#chatgpt`
 - [OpenMausBot](https://github.com/milind-soni/OpenMausBot) — Open-source Grok Bot alternative with a virtual machine that bots can use — `★32.8k` · `TypeScript` · `Apache-2.0` · `#ai-agents` `#claude-code` `#codex`
+- [ReMynd](https://remyndai.com/) — ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
@@ -239,4 +240,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **86** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **87** · Updated: 2026-12-21_
